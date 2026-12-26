@@ -1,0 +1,10 @@
+// A two-way fee split. Nothing is created, nothing is lost.
+#[total]
+pub fn split_fee(amount: u32, creator_bps: u32) -> u32
+    requires { creator_bps <= 10000 }
+    ensures { result <= amount }
+    ensures { creator_bps == 10000 ==> result == amount }
+    ensures { creator_bps == 0 ==> result == 0 }
+{
+    ((amount as u64) * (creator_bps as u64) / 10000) as u32
+}
