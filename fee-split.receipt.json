@@ -1,0 +1,26 @@
+{
+  "spec": "openrattle.receipt/v0",
+  "body": {
+    "checker": "openrattle-checker@0.1.0",
+    "functions": [
+      {
+        "cases": 10000,
+        "mode": "sampled",
+        "name": "split_fee",
+        "verdict": "pass"
+      }
+    ],
+    "level": 0,
+    "params": {
+      "cases": 10000,
+      "exhaustiveLimit": 65536,
+      "fuel": 200000,
+      "seed": 42
+    },
+    "sourceHash": "0x1626a81ff12b8e918338c56fc375142c00c9d00432dc857c527d46b963bd929d",
+    "syntaxRef": "anthropics/rattle@3237c1496",
+    "verdict": "pass"
+  },
+  "receiptHash": "0x244a62235b11099883542afa0d23df73d8b203c76b2dfe33922f1e7dd669d222",
+  "createdAt": "2026-12-26T11:26:54.085Z"
+}
