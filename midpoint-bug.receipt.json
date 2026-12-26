@@ -1,0 +1,26 @@
+{
+  "spec": "openrattle.receipt/v0",
+  "body": {
+    "checker": "openrattle-checker@0.1.0",
+    "functions": [
+      {
+        "cases": 10,
+        "mode": "sampled",
+        "name": "midpoint",
+        "verdict": "fail"
+      }
+    ],
+    "level": 0,
+    "params": {
+      "cases": 2000,
+      "exhaustiveLimit": 65536,
+      "fuel": 200000,
+      "seed": 42
+    },
+    "sourceHash": "0x1516e1ff3c5678feae678f29dcbf91bdd93f434b6d67f2f529294ecd00540ccb",
+    "syntaxRef": "anthropics/rattle@3237c1496",
+    "verdict": "fail"
+  },
+  "receiptHash": "0xdee63fb115aef86ea4f2d5902a44f920858169a82a284a0998f956ef82484d20",
+  "createdAt": "2026-12-26T11:26:54.253Z"
+}
